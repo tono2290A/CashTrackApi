@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\controllers\\gastoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\controllers\\gastoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\dtos\\creategastodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\dtos\\creategastodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\models\\detallegasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\detallegasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|c:\\users\\gadiel\\documents\\tareas\\ingenir\u00EDa del sotfware\\proyecto\\cashtrack\\back-end\\cashtrackapi\\cashtrackapi\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GastosController.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Controllers\\GastosController.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Controllers\\GastosController.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Controllers\\GastosController.cs",
+              "RelativeToolTip": "CashTrackApi\\Controllers\\GastosController.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowBIBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:28:23.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "CashTrackApi\\Controllers\\CategoriaController.cs",
+              "ViewState": "AQIAAI4AAAAAAAAAAAAAABkAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:28:25.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CashTrackApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\appsettings.json",
+              "RelativeToolTip": "CashTrackApi\\appsettings.json",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwAgAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T21:29:04.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "CashTrackApi\\Data\\AppDBContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:09:17.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Program.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Program.cs",
+              "RelativeToolTip": "CashTrackApi\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:28:25.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateGastoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "RelativeToolTip": "CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAA1wAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T22:12:41.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\Categoria.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\Categoria.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAgwBMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:30:30.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DetalleGasto.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\DetalleGasto.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\DetalleGasto.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\DetalleGasto.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\DetalleGasto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:31:15.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\Estado.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\Estado.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\Estado.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\Estado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:30:52.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Gasto.cs",
+              "DocumentMoniker": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\Gasto.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\Gasto.cs",
+              "ToolTip": "C:\\Users\\Gadiel\\Documents\\Tareas\\Ingenir\u00EDa del sotfware\\Proyecto\\CashTrack\\back-end\\CashTrackApi\\CashTrackApi\\Models\\Gasto.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\Gasto.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwBwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:31:55.779Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

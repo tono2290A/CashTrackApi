@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\controllers\\gastoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\controllers\\gastoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\dtos\\creategastodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\dtos\\creategastodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\models\\detallegasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\detallegasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|d:\\noveno semetre\\ingenieria de software\\cachtrack\\cashtrackapi\\cashtrackapi\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F309975-8BD7-4912-8B4B-DEF13D1D23E8}|CashTrackApi\\CashTrackApi.csproj|solutionrelative:cashtrackapi\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GastosController.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Controllers\\GastosController.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Controllers\\GastosController.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Controllers\\GastosController.cs",
+              "RelativeToolTip": "CashTrackApi\\Controllers\\GastosController.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowBIBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:28:23.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Controllers\\CategoriaController.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "CashTrackApi\\Controllers\\CategoriaController.cs",
+              "ViewState": "AQIAAI4AAAAAAAAAAAAAABkAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:28:25.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CashTrackApi\\appsettings.json",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\appsettings.json",
+              "RelativeToolTip": "CashTrackApi\\appsettings.json",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwAgAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T21:29:04.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Data\\AppDBContext.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "CashTrackApi\\Data\\AppDBContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:09:17.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Program.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Program.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Program.cs",
+              "RelativeToolTip": "CashTrackApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:28:25.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateGastoDto.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "RelativeToolTip": "CashTrackApi\\DTOs\\CreateGastoDto.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAA1wAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T22:12:41.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\Categoria.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\Categoria.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\Categoria.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAgwBMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:30:30.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DetalleGasto.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\DetalleGasto.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\DetalleGasto.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\DetalleGasto.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\DetalleGasto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:31:15.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\Estado.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\Estado.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\Estado.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\Estado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:30:52.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Gasto.cs",
+              "DocumentMoniker": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\Gasto.cs",
+              "RelativeDocumentMoniker": "CashTrackApi\\Models\\Gasto.cs",
+              "ToolTip": "D:\\NOVENO SEMETRE\\INGENIERIA DE SOFTWARE\\CachTrack\\CashTrackApi\\CashTrackApi\\Models\\Gasto.cs",
+              "RelativeToolTip": "CashTrackApi\\Models\\Gasto.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwBwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:31:55.779Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
